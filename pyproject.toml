@@ -1,0 +1,11 @@
+[project]
+name = "puzzle_game"
+version = "0.1"
+description = "A sliding puzzle game"
+authors = [{name = "Dan Gorton", email = "danne.gorton@gmail.com"}]
+dependencies = ["pygame>=2.1.0"]
+requires-python = ">=3.8"
+
+[build-system]
+requires = ["pygame"]
+build-backend = "pygame"
